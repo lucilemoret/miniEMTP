@@ -11,8 +11,8 @@ Circuit is created by user in main.py. Network.py constructs the matrix for each
 
 
 
+
+An environement was created with mini conda. To activate the environement : 
 conda env create -f environment.yml
-
 conda activate circuits_sim
-
 python main.py
